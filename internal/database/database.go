@@ -4,7 +4,7 @@ import (
 	"gorm.io/driver/postgres"
 	"gorm.io/gorm"
 
-	"bitbucket.org/cryntra-solutions/cryntra-backend-template/internal/models"
+	"github.com/tkongolo/backend-template/internal/models"
 )
 
 func Connect(dsn string) (*gorm.DB, error) {

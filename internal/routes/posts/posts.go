@@ -4,8 +4,8 @@ import (
 	"github.com/gin-gonic/gin"
 	"gorm.io/gorm"
 
-	"bitbucket.org/cryntra-solutions/cryntra-backend-template/internal/handlers"
-	"bitbucket.org/cryntra-solutions/cryntra-backend-template/internal/middleware"
+	"github.com/tkongolo/backend-template/internal/handlers"
+	"github.com/tkongolo/backend-template/internal/middleware"
 )
 
 func RegisterPostRoutes(r *gin.RouterGroup, db *gorm.DB) {

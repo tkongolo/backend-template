@@ -7,8 +7,8 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/joho/godotenv"
 
-	"bitbucket.org/cryntra-solutions/cryntra-backend-template/internal/database"
-	"bitbucket.org/cryntra-solutions/cryntra-backend-template/internal/routes"
+	"github.com/tkongolo/backend-template/internal/database"
+	"github.com/tkongolo/backend-template/internal/routes"
 )
 
 func main() {

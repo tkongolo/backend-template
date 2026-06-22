@@ -9,7 +9,7 @@ import (
 	"golang.org/x/crypto/bcrypt"
 	"gorm.io/gorm"
 
-	"bitbucket.org/cryntra-solutions/cryntra-backend-template/internal/models"
+	"github.com/tkongolo/backend-template/internal/models"
 )
 
 var jwtKey = []byte("change_this_secret")

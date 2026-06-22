@@ -1,4 +1,4 @@
-module bitbucket.org/cryntra-solutions/cryntra-backend-template
+module github.com/tkongolo/backend-template
 
 go 1.25.0
 
