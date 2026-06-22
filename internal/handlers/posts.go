@@ -6,7 +6,7 @@ import (
 	"github.com/gin-gonic/gin"
 	"gorm.io/gorm"
 
-	"bitbucket.org/cryntra-solutions/cryntra-backend-template/internal/models"
+	"github.com/tkongolo/backend-template/internal/models"
 )
 
 type createPostPayload struct {
